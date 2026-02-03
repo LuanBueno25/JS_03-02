@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.quadrado1 {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  margin: 20px;
+}
+
+.quadrado2 {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  margin: 20px;
+}
+
+ 
+  .container {
+    width: 200px;
+    height: 200px;
+    background-color: #3498db; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+  }
+
+  .inner-box {
+    width: 100px;
+    height: 100px;
+    background-color: #e74c3c; 
+  }
+
+.tipo1 {
+    background-color: yellowgreen;
+    color: black;
+}
+
+.tipo2 {
+    background-color: black;
+    color: white;
+}
+
+.tipo3 {
+    background-color: pink;
+    color: red;
+}
